@@ -3,25 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log Masuk | Sistem Sukan Sekolah (STORMS)</title>
+    <title>Log Masuk | STORMS360 - Sistem Pengurusan Kejohanan Sukan</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <style>
         body {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
-            height: 100vh;
+            background: linear-gradient(135deg, #0b192c 0%, #1e3a8a 55%, #2563eb 100%);
+            min-height: 100vh;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        .header-container {
-            margin-top: 50px;
+        .main-wrapper {
+            min-height: 100vh;
+            padding: 2rem 0;
         }
 
         .login-card {
-            border-radius: 15px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+        }
+
+        .showcase-link {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            width: 100%;
+        }
+
+        .showcase-card {
+            border-radius: 18px;
+            border: 1px solid rgba(125, 211, 252, 0.28);
+            box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+            background: linear-gradient(160deg, rgba(15, 23, 42, 0.88) 0%, rgba(30, 58, 138, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            color: #ffffff;
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .showcase-link:hover .showcase-card {
+            transform: translateY(-4px);
+            border-color: rgba(125, 211, 252, 0.75);
+            box-shadow: 0 18px 40px rgba(14, 165, 233, 0.28);
+        }
+
+        .logo-360 {
+            width: 13.5rem;
+            max-width: 100%;
+            height: auto;
+            filter: drop-shadow(0 8px 18px rgba(56, 189, 248, 0.35));
+            transition: transform 0.3s ease;
+        }
+
+        .showcase-link:hover .logo-360 {
+            transform: scale(1.04);
+        }
+
+        .badge-360 {
+            background: rgba(56, 189, 248, 0.18);
+            color: #7dd3fc;
+            border: 1px solid rgba(125, 211, 252, 0.4);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .feature-item {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 0.75rem 1rem;
+        }
+
+        .btn-launch-360 {
+            background: linear-gradient(90deg, #0284c7 0%, #38bdf8 100%);
             border: none;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            background: rgba(255, 255, 255, 0.95);
+            color: #061326;
+            font-weight: 700;
+            border-radius: 10px;
+            padding: 0.75rem 1rem;
         }
 
         .btn-login {
@@ -50,21 +111,26 @@
 </head>
 <body class="d-flex align-items-center">
 
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-md-5 col-lg-4">
-                
-                <div class="header-container text-center mb-4 text-white">
-                    <img src="assets/storm.png" alt="Logo STORMS" style="width: 15rem; height: auto;">
-                </div>
+    <div class="container main-wrapper d-flex align-items-center">
+        <div class="row g-4 justify-content-center align-items-stretch w-100 mx-auto" style="max-width: 980px;">
 
-                <div class="card login-card p-4">
+            <!-- KONTAINER KIRI: BORANG LOG MASUK -->
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+                <div class="card login-card p-4 p-md-5">
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <div>
+                            <span class="badge bg-primary-subtle text-primary mb-1">Portal Akses</span>
+                            <h4 class="fw-bold text-dark mb-0">Log Masuk STORMS360</h4>
+                        </div>
+                        <i class="bi bi-shield-lock-fill fs-3 text-primary"></i>
+                    </div>
+
                     <form id="login-form">
                         <div class="mb-3">
                             <label class="form-label">Tahun Kejohanan</label>
                             <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-calendar-event"></i></span>
-                                <input type="number" id="login-tahun" class="form-control" value="2025" required>
+                                <input type="number" id="login-tahun" class="form-control" value="2026" required>
                             </div>
                         </div>
 
@@ -109,11 +175,60 @@
                     <div id="login-msg" class="mt-3 small text-center"></div>
                 </div>
 
-                <p class="text-center mt-4 text-white-50 small">
-                    &copy; 2025 Sistem Olahraga Tahunan Sekolah
+                <p class="text-center mt-3 mb-0 text-white-50 small">
+                    &copy; 2026 STORMS360 &bull; Naik Taraf Sistem Olahraga &amp; Kejohanan Sukan
                 </p>
-
             </div>
+
+            <!-- KONTAINER KANAN: PAUTAN BUKA SISTEM STORMS360 BAHARU -->
+            <div class="col-lg-6 d-flex">
+                <a href="https://skabanggesa.github.io/storms360" target="_blank" rel="noopener noreferrer" class="showcase-link" title="Buka Sistem STORMS360 Baharu">
+                    <div class="card showcase-card p-4 p-md-5 w-100 d-flex flex-column justify-content-between text-center">
+                        <div>
+                            <span class="badge badge-360 rounded-pill px-3 py-2 mb-3">
+                                <i class="bi bi-box-arrow-up-right me-1"></i> Klik Untuk Buka STORMS360 Baharu
+                            </span>
+
+                            <div class="my-2">
+                                <img src="assets/storms360-logo.webp" alt="Logo STORMS360" class="logo-360">
+                            </div>
+
+                            <h3 class="fw-bold mt-3 mb-1">STORMS360</h3>
+                            <p class="text-info small fw-semibold mb-2">
+                                Sports Tournament Management System
+                            </p>
+                            <p class="text-light small opacity-75 mb-4">
+                                Klik kad ini untuk membuka portal sistem STORMS360 baharu (skabanggesa.github.io/storms360).
+                            </p>
+                        </div>
+
+                        <div>
+                            <div class="text-start d-flex flex-column gap-2 mb-3">
+                                <div class="feature-item d-flex align-items-center gap-3">
+                                    <i class="bi bi-trophy-fill text-warning fs-5"></i>
+                                    <div class="small">
+                                        <div class="fw-semibold">Keputusan &amp; Carta Pantas</div>
+                                        <div class="text-white-50">Semakan markah dan kedudukan terkini lebih teratur.</div>
+                                    </div>
+                                </div>
+                                <div class="feature-item d-flex align-items-center gap-3">
+                                    <i class="bi bi-diagram-3-fill text-info fs-5"></i>
+                                    <div class="small">
+                                        <div class="fw-semibold">Pengurusan Pertandingan &amp; Rumah Sukan</div>
+                                        <div class="text-white-50">Akses berasingan untuk Urusetia, Guru Rumah Sukan dan Pengguna.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="btn-launch-360 w-100 d-flex align-items-center justify-content-center gap-2">
+                                <span>Buka Sistem STORMS360</span>
+                                <i class="bi bi-arrow-up-right-square-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
         </div>
     </div>
 
